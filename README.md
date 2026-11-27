@@ -2,7 +2,7 @@
 
 An interactive, browser-based calculator that determines the urban block size that maximizes pedestrian accessibility to all surrounding parcels within a given walkshed distance. Companion tool for:
 
-> Sevtsuk, A. (2026). *Are Smaller Blocks More Walkable? Testing the Nonlinear Relationship Between Urban Block Size and Pedestrian Travel.*
+> Sevtsuk, A. (2026). When Smaller Blocks Are Better for Walking: Block Size, Pedestrian Accessibility, and the Case for Context- Sensitive Guidance. *Journal of Planning Education and Research*, 1–14. https://doi.org/10.1177/0739456X261511282.
 
 **[Launch the Calculator →](https://city-form-lab.github.io/walkable-blocks/)**
 
